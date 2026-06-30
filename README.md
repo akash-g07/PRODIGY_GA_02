@@ -19,7 +19,7 @@ This project uses the Hugging Face `diffusers` library to load a pre-trained Sta
 ### Project Structure
 ### Installation
 ```bash
-git clone https://github.com/your-username/Image-Generation-with-Pretrained-Models.git
+git clone https://github.com/akash-g07/PRODIGY_GA_02.git
 cd Image-Generation-with-Pretrained-Models
 pip install -r requirements.txt
 from image_generation import generate_image
